@@ -43,7 +43,7 @@ enum state
 
 bossState = state.main;
 homeX = x;
-homeY = 1216;
+homeY = y;
 //dashTargetX = 
 //dashTargetY
 dashSpeed = 4;
@@ -69,5 +69,8 @@ specialPhase = 0;   // 0 = go to middle, 1 = slam, 2 = recover
 specialTimer = 0;
 
 triggerd = false;
-
+triggerd2 = false;
 amount = 0;
+
+letsGo1 = 0;
+letsgo2 = 0;

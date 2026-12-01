@@ -34,7 +34,7 @@ if (!variable_global_exists("player_did_the_secret_thing"))
 {
 	
 	global.player_did_the_secret_thing = array_create(1, false)
-	//global.player_did_the_secret_thing[0] = true;
+	global.player_did_the_secret_thing[0] = true;
 	
 }
 

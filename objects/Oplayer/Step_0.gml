@@ -980,6 +980,7 @@ if (string_ends_with(code, "TIKI")) {
 	
 if place_meeting( x, y,oLevelEnd) && room == LavaTip
 {
+	global.level_unlocked[6] = true;
 	room_goto(EndRoom);
 }
 	

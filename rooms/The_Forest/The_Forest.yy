@@ -152,6 +152,7 @@
     {"name":"inst_17724752","path":"rooms/The_Forest/The_Forest.yy",},
     {"name":"inst_6905E711","path":"rooms/The_Forest/The_Forest.yy",},
     {"name":"inst_2068F2F0","path":"rooms/The_Forest/The_Forest.yy",},
+    {"name":"inst_43F95099","path":"rooms/The_Forest/The_Forest.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -302,6 +303,7 @@
         {"$GMRInstance":"v4","%Name":"inst_17724752","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_17724752","objectId":{"name":"oFakeWall","path":"objects/oFakeWall/oFakeWall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":22.0,"scaleY":8.0,"x":2624.0,"y":5136.0,},
         {"$GMRInstance":"v4","%Name":"inst_6905E711","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6905E711","objectId":{"name":"oVolcanoWall","path":"objects/oVolcanoWall/oVolcanoWall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":22.0,"scaleY":8.0,"x":2624.0,"y":5136.0,},
         {"$GMRInstance":"v4","%Name":"inst_2068F2F0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2068F2F0","objectId":{"name":"oSecretThing","path":"objects/oSecretThing/oSecretThing.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2864.0,"y":5168.0,},
+        {"$GMRInstance":"v4","%Name":"inst_43F95099","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43F95099","objectId":{"name":"oLevelEnd","path":"objects/oLevelEnd/oLevelEnd.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2528.0,"y":5248.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278222592,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
